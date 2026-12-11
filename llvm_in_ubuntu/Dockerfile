@@ -9,6 +9,7 @@ RUN apt-get update && \
     clang-${LLVM_VERSION} \
     clangd-${LLVM_VERSION} \
     libclang-${LLVM_VERSION}-dev \
+    libclang-rt-${LLVM_VERSION}-dev \
     libc++-${LLVM_VERSION}-dev \
     libc++abi-${LLVM_VERSION}-dev \
     libomp-${LLVM_VERSION}-dev \
